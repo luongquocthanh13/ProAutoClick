@@ -1,0 +1,15 @@
+Privacy policy 
+
+Privacy Policy – Pro Auto Clicker Last updated: [16 Dec 2026]
+
+Pro Auto Clicker does not collect, transmit, sell or share any personal data.
+
+What the extension stores: the click points you save (name, page address, a CSS selector, short element text and position), your settings, the current run state and an activity log. All of it is stored locally in your browser using chrome.storage.local and never leaves your device.
+
+What it does not do: it has no server, no account system, no analytics, no advertising and no tracking. It makes no network requests of its own.
+
+Permissions: the extension needs access to pages only to find and click the elements you saved, and only on the tab you select.
+
+Removing data: uninstalling the extension deletes all stored data. You can also clear the log and delete saved points inside the extension.
+
+Contact: [luongquocthanh13@gmail.com]
